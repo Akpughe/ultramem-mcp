@@ -1,0 +1,33 @@
+{
+  "name": "ultramem-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for UltraMem — give any MCP client (Claude, Cursor, …) durable, cross-session memory. Thin client of the UltraMem HTTP API.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "bin": {
+    "ultramem-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.18.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "@types/node": "^20.14.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Akpughe/ultramem-mcp.git"
+  }
+}
